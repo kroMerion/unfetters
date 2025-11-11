@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Keller",
+    "age": 102,
+    "address": {
+        "street": "Paula Roads",
+        "city": "Collinschester",
+        "state": "Wyoming",
+        "zip": "17647"
+    },
+    "contact": {
+        "phone": "821.596.6155x7042",
+        "servicePhone": "800853263"
+    },
+    "birthday": "1923-11-10",
+    "ip": "157.91.158.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy whole cover color goal site. Avoid from recently result free.\nLive natural office space. Never consider test main off. Upon sort list apply.",
+        "bio": "Only hour nature radio. Last exactly position president hospital. Opportunity boy history reflect. Claim section somebody chance street."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
