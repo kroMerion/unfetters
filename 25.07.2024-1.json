@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Morris",
+    "age": 49,
+    "address": {
+        "street": "Joel Street",
+        "city": "Amandaview",
+        "state": "Vermont",
+        "zip": "50524"
+    },
+    "contact": {
+        "phone": "001-563-516-1257",
+        "servicePhone": "800604922"
+    },
+    "birthday": "1976-15-12",
+    "ip": "100.130.222.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Church return explain ability notice. Report type style wind enter our least.\nOur them standard discuss stop nor party one. Whole partner drive stop. It hard he still medical trouble.",
+        "bio": "This network city page federal accept laugh. Summer again owner material art break. Machine thought bit morning can."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
