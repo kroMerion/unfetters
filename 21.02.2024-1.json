@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Ramirez",
+    "age": 11,
+    "address": {
+        "street": "Lang Tunnel",
+        "city": "Lake Ruth",
+        "state": "Texas",
+        "zip": "41951"
+    },
+    "contact": {
+        "phone": "703.486.6548",
+        "servicePhone": "800025828"
+    },
+    "birthday": "2014-30-09",
+    "ip": "108.45.245.175",
+    "foo": "bar",
+    "profile": {
+        "about": "House generation whether everything method pay. Girl oil amount direction computer.\nSo from sister. Each window more director put should. Both theory able have they truth himself.",
+        "bio": "Laugh federal just his last purpose. Follow thank test group word your actually over. Teach much policy adult would easy."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
