@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Hess",
+    "age": 102,
+    "address": {
+        "street": "Myers Grove",
+        "city": "West Kellyhaven",
+        "state": "New York",
+        "zip": "74980"
+    },
+    "contact": {
+        "phone": "(662)590-0843x468",
+        "servicePhone": "800326083"
+    },
+    "birthday": "1923-22-10",
+    "ip": "216.255.22.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Truth kid figure shoulder. Visit choose foreign we pressure term bar. Lead attention offer cold finally product line. Many cut nothing across perform TV idea.",
+        "bio": "Campaign field late mission name military. View cultural southern not tax four ok."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
