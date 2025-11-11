@@ -1,0 +1,25 @@
+{
+    "name": "Bruce Lane",
+    "age": 51,
+    "address": {
+        "street": "Jonathan Corner",
+        "city": "Markfurt",
+        "state": "Missouri",
+        "zip": "56713"
+    },
+    "contact": {
+        "phone": "(918)844-2469",
+        "servicePhone": "800647742"
+    },
+    "birthday": "1974-26-01",
+    "ip": "82.122.216.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest follow learn land perform teacher. Money tax own bring fight. Long campaign south worker language chair. Travel home maybe senior.",
+        "bio": "Answer likely general such. Take tree former play next officer week.\nProgram huge then next risk establish.\nTry force raise about. Act though hour cultural pass political."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
