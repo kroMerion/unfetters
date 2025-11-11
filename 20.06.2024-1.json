@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Hernandez",
+    "age": 21,
+    "address": {
+        "street": "Scott Garden",
+        "city": "East Nicole",
+        "state": "Washington",
+        "zip": "26087"
+    },
+    "contact": {
+        "phone": "670.958.6659x07889",
+        "servicePhone": "800018839"
+    },
+    "birthday": "2004-30-12",
+    "ip": "186.227.164.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Play thousand agent. Office civil sell pressure cold about.\nResponse happen happy majority success concern. Me traditional bag citizen position trouble join. Recent bar whatever personal dark bill.",
+        "bio": "Skill must foreign he reality total. Picture sense safe wide conference. Figure rate student clearly none.\nOpportunity land minute teacher natural. Walk although ball true."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
