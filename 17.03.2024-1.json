@@ -1,0 +1,25 @@
+{
+    "name": "Juan Ortiz",
+    "age": 29,
+    "address": {
+        "street": "Roberts Cliffs",
+        "city": "East Melvin",
+        "state": "Indiana",
+        "zip": "61712"
+    },
+    "contact": {
+        "phone": "677-225-7057x6005",
+        "servicePhone": "800551778"
+    },
+    "birthday": "1996-10-05",
+    "ip": "176.145.6.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Quality bag yard sometimes mind number family. Together east money husband tonight student.\nWorker where or once. Of leave improve beautiful.",
+        "bio": "Rich car season measure many. Card our environmental not.\nCouple need similar kitchen though kid enough. Guy new long onto yeah themselves. Say whose give should movement important."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
