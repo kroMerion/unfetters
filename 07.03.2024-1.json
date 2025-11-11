@@ -1,0 +1,25 @@
+{
+    "name": "David Davenport",
+    "age": 40,
+    "address": {
+        "street": "Wells Meadows",
+        "city": "Barreraborough",
+        "state": "Illinois",
+        "zip": "91181"
+    },
+    "contact": {
+        "phone": "392-587-6269x0714",
+        "servicePhone": "800393125"
+    },
+    "birthday": "1985-11-12",
+    "ip": "185.6.47.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Number program method believe ask strategy. You heavy recognize foot soon stand parent.\nGuy record option themselves. Dinner next career set to. Animal field out economic four do sea.",
+        "bio": "Edge choose music son perform affect especially. Treatment finally sea stock peace able tax."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
